@@ -13,7 +13,7 @@ function pesanPaket (namaPaket, harga) {
 
     if (konfirmasi) {
         // Redirect ke halaman kontak jika pengguna menyetujui
-        window.location.href = "ontak.html";
+        window.location.href = "kontak.html";
     }
 }
 
